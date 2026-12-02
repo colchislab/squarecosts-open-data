@@ -1,0 +1,505 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="778" height="1047" viewBox="0 0 778 1047" font-family="Inter, DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="778" height="1047" fill="#ffffff"/>
+<text x="20" y="30" font-size="18" font-weight="700" fill="#191919">Which protections each state has</text>
+<text x="20" y="50" font-size="12" fill="#666666">Filled = in state law. Half = registration only, or a licence or contract rule only for jobs over $10,000. Empty = not found.</text>
+<text x="227.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Licence</text>
+<text x="301.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Written</text>
+<text x="301.0" y="104" font-size="11.5" text-anchor="middle" fill="#191919">contract</text>
+<text x="375.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Deposit</text>
+<text x="375.0" y="104" font-size="11.5" text-anchor="middle" fill="#191919">protection</text>
+<text x="449.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Recovery</text>
+<text x="449.0" y="104" font-size="11.5" text-anchor="middle" fill="#191919">fund</text>
+<text x="523.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Storm-repair</text>
+<text x="523.0" y="104" font-size="11.5" text-anchor="middle" fill="#191919">cancel right</text>
+<text x="597.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Contractor</text>
+<text x="597.0" y="104" font-size="11.5" text-anchor="middle" fill="#191919">bond</text>
+<text x="671.0" y="90" font-size="11.5" text-anchor="middle" fill="#191919">Cooling-off</text>
+<text x="671.0" y="104" font-size="11.5" text-anchor="middle" fill="#191919">> 3 days</text>
+<text x="738" y="104" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="700">Score</text>
+<rect x="16" y="108" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="120" font-size="11.5" fill="#191919">1. California</text>
+<rect x="221.0" y="110" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="110" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="110" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.5" y="110.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="110" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.0" y="110" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.0" y="110" width="12" height="12" rx="2" fill="#2370cd"/>
+<text x="738" y="120" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">6</text>
+<text x="22" y="137" font-size="11.5" fill="#191919">2. Arizona</text>
+<rect x="221.0" y="127" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="127" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="127.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="127" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.0" y="127" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.0" y="127" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="127.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="137" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">5</text>
+<rect x="16" y="142" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="154" font-size="11.5" fill="#191919">2. Maryland</text>
+<rect x="221.0" y="144" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="144" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="144" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.0" y="144" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="144.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="144.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.0" y="144" width="12" height="12" rx="2" fill="#2370cd"/>
+<text x="738" y="154" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">5</text>
+<text x="22" y="171" font-size="11.5" fill="#191919">2. Nevada</text>
+<rect x="221.0" y="161" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="161" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="161" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.0" y="161" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="161.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.0" y="161" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="161.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="171" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">5</text>
+<rect x="16" y="176" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="188" font-size="11.5" fill="#191919">5. Massachusetts</text>
+<rect x="221.0" y="178" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="178" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="178" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.0" y="178" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="178.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="178.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="178.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="188" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">4</text>
+<text x="22" y="205" font-size="11.5" fill="#191919">5. Minnesota</text>
+<rect x="221.0" y="195" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="195" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="195.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="195" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.0" y="195" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="195.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="195.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="205" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">4</text>
+<rect x="16" y="210" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="222" font-size="11.5" fill="#191919">7. Alabama</text>
+<rect x="221.0" y="212" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="212.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="212.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="212" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.0" y="212" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="212.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="212.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="222" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<text x="22" y="239" font-size="11.5" fill="#191919">7. Alaska</text>
+<rect x="221.0" y="229" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="229.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="229.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="229.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="229.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.0" y="229" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.0" y="229" width="12" height="12" rx="2" fill="#2370cd"/>
+<text x="738" y="239" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<rect x="16" y="244" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="256" font-size="11.5" fill="#191919">7. Florida</text>
+<rect x="221.0" y="246" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="246.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="246.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="246" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.0" y="246" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="246.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="246.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="256" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<text x="22" y="273" font-size="11.5" fill="#191919">7. Hawaii</text>
+<rect x="221.0" y="263" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="263" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="263.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="263" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="263.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="263.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="263.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="273" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<rect x="16" y="278" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="290" font-size="11.5" fill="#191919">7. New York</text>
+<rect x="221.5" y="280.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.0" y="280" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="280" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.5" y="280.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="280" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="280.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="280.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="290" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<text x="22" y="307" font-size="11.5" fill="#191919">7. Oregon</text>
+<rect x="221.0" y="297" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="297" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="297.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="297.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="297.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.0" y="297" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="297.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="307" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<rect x="16" y="312" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="324" font-size="11.5" fill="#191919">7. South Carolina</text>
+<rect x="221.0" y="314" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="314.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="314.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="314.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="314" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.0" y="314" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="314.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="324" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<text x="22" y="341" font-size="11.5" fill="#191919">7. Virginia</text>
+<rect x="221.0" y="331" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="331" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="331.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="331" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="331.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="331.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="331.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="341" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<rect x="16" y="346" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="358" font-size="11.5" fill="#191919">7. West Virginia</text>
+<rect x="221.0" y="348" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="348" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="348.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="348.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="348" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="348.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="348.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="358" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">3</text>
+<text x="22" y="375" font-size="11.5" fill="#191919">16. Connecticut</text>
+<rect x="221.0" y="365" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="371" width="12" height="6" fill="#2370cd"/>
+<rect x="295.0" y="365" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="365.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="365" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="365.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="365.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="365.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="375" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<rect x="16" y="380" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="392" font-size="11.5" fill="#191919">16. District of Columbia</text>
+<rect x="221.0" y="382" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="388" width="12" height="6" fill="#2370cd"/>
+<rect x="295.0" y="382" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="382.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="382.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="382.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.0" y="382" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="382.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="392" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<text x="22" y="409" font-size="11.5" fill="#191919">16. North Carolina</text>
+<rect x="221.0" y="399" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="405" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="399.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="399.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="399" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.0" y="399" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="399.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="399.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="409" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<rect x="16" y="414" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="426" font-size="11.5" fill="#191919">16. North Dakota</text>
+<rect x="221.0" y="416" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="422" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="416.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="416.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="416.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="416" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="416.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.0" y="416" width="12" height="12" rx="2" fill="#2370cd"/>
+<text x="738" y="426" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<text x="22" y="443" font-size="11.5" fill="#191919">16. Pennsylvania</text>
+<rect x="221.0" y="433" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="439" width="12" height="6" fill="#2370cd"/>
+<rect x="295.0" y="433" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="433" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.5" y="433.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="433.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="433.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="433.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="443" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<rect x="16" y="448" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="460" font-size="11.5" fill="#191919">16. Vermont</text>
+<rect x="221.0" y="450" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="456" width="12" height="6" fill="#2370cd"/>
+<rect x="295.0" y="450" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="450" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.5" y="450.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="450.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="450.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="450.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="460" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<text x="22" y="477" font-size="11.5" fill="#191919">16. Washington</text>
+<rect x="221.0" y="467" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="473" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="467.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="467.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.0" y="467" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="517.5" y="467.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.0" y="467" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="467.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="477" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<rect x="16" y="482" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="494" font-size="11.5" fill="#191919">16. Wisconsin</text>
+<rect x="221.0" y="484" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="490" width="12" height="6" fill="#2370cd"/>
+<rect x="295.0" y="484" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="484.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="484.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="484" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="484.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="484.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="494" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2.5</text>
+<text x="22" y="511" font-size="11.5" fill="#191919">24. Arkansas</text>
+<rect x="221.0" y="501" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="501.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="501.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="501.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="501" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="501.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="501.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="511" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<rect x="16" y="516" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="528" font-size="11.5" fill="#191919">24. Georgia</text>
+<rect x="221.0" y="518" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="518.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="518.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="518.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="518" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="518.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="518.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="528" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<text x="22" y="545" font-size="11.5" fill="#191919">24. Illinois</text>
+<rect x="221.5" y="535.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.0" y="535" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="535.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="535.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="535" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="535.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="535.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="545" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<rect x="16" y="550" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="562" font-size="11.5" fill="#191919">24. Indiana</text>
+<rect x="221.5" y="552.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.0" y="552" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="552.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="552.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="552" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="552.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="552.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="562" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<text x="22" y="579" font-size="11.5" fill="#191919">24. Maine</text>
+<rect x="221.5" y="569.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.0" y="569" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.0" y="569" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.5" y="569.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="569.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="569.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="569.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="579" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<rect x="16" y="584" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="596" font-size="11.5" fill="#191919">24. Michigan</text>
+<rect x="221.0" y="586" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="586" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="586.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="586.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="586.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="586.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="586.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="596" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<text x="22" y="613" font-size="11.5" fill="#191919">24. Mississippi</text>
+<rect x="221.0" y="603" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="603.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="603.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="603.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="603" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="603.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="603.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="613" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<rect x="16" y="618" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="630" font-size="11.5" fill="#191919">24. New Mexico</text>
+<rect x="221.0" y="620" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="620.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="620.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="620.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="620.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.0" y="620" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="665.5" y="620.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="630" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<text x="22" y="647" font-size="11.5" fill="#191919">24. Rhode Island</text>
+<rect x="221.0" y="637" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.0" y="637" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="637.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="637.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="637.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="637.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="637.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="647" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<rect x="16" y="652" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="664" font-size="11.5" fill="#191919">24. Utah</text>
+<rect x="221.0" y="654" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="295.5" y="654.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="654.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="654.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="654" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="654.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="654.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="664" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">2</text>
+<text x="22" y="681" font-size="11.5" fill="#191919">34. Nebraska</text>
+<rect x="221.0" y="671" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="677" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="671.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="671.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="671.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="671" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="671.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="671.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="681" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1.5</text>
+<rect x="16" y="686" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="698" font-size="11.5" fill="#191919">34. New Jersey</text>
+<rect x="221.0" y="688" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="694" width="12" height="6" fill="#2370cd"/>
+<rect x="295.0" y="688" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="688.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="688.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="688.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="688.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="688.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="698" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1.5</text>
+<text x="22" y="715" font-size="11.5" fill="#191919">34. Tennessee</text>
+<rect x="221.0" y="705" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="711" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="705.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="705.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="705.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="705" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="705.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="705.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="715" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1.5</text>
+<rect x="16" y="720" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="732" font-size="11.5" fill="#191919">37. Colorado</text>
+<rect x="221.5" y="722.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="722.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="722.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="722.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="722" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="722.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="722.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="732" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<text x="22" y="749" font-size="11.5" fill="#191919">37. Delaware</text>
+<rect x="221.5" y="739.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.0" y="739" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="369.5" y="739.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="739.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="739.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="739.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="739.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="749" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<rect x="16" y="754" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="766" font-size="11.5" fill="#191919">37. Kentucky</text>
+<rect x="221.5" y="756.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="756.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="756.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="756.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="756" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="756.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="756.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="766" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<text x="22" y="783" font-size="11.5" fill="#191919">37. Missouri</text>
+<rect x="221.5" y="773.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="773.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="773.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="773.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="773" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="773.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="773.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="783" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<rect x="16" y="788" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="800" font-size="11.5" fill="#191919">37. Oklahoma</text>
+<rect x="221.5" y="790.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="790.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="790.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="790.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="790" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="790.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="790.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="800" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<text x="22" y="817" font-size="11.5" fill="#191919">37. South Dakota</text>
+<rect x="221.5" y="807.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="807.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="807.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="807.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="807" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="807.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="807.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="817" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<rect x="16" y="822" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="834" font-size="11.5" fill="#191919">37. Texas</text>
+<rect x="221.5" y="824.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="824.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.0" y="824" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="443.5" y="824.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="824.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="824.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="824.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="834" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<text x="22" y="851" font-size="11.5" fill="#191919">37. Wyoming</text>
+<rect x="221.5" y="841.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="841.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="841.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="841.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.0" y="841" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="591.5" y="841.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="841.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="851" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">1</text>
+<rect x="16" y="856" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="868" font-size="11.5" fill="#191919">45. Idaho</text>
+<rect x="221.0" y="858" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="864" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="858.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="858.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="858.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="858.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="858.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="858.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="868" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0.5</text>
+<text x="22" y="885" font-size="11.5" fill="#191919">45. Iowa</text>
+<rect x="221.0" y="875" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="881" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="875.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="875.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="875.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="875.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="875.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="875.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="885" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0.5</text>
+<rect x="16" y="890" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="902" font-size="11.5" fill="#191919">45. Louisiana</text>
+<rect x="221.0" y="892" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="898" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="892.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="892.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="892.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="892.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="892.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="892.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="902" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0.5</text>
+<text x="22" y="919" font-size="11.5" fill="#191919">45. Montana</text>
+<rect x="221.0" y="909" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="221.0" y="915" width="12" height="6" fill="#2370cd"/>
+<rect x="295.5" y="909.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="909.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="909.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="909.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="909.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="909.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="919" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0.5</text>
+<rect x="16" y="924" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="936" font-size="11.5" fill="#191919">45. Ohio</text>
+<rect x="221.5" y="926.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.0" y="926" width="12" height="12" rx="2" fill="none" stroke="#2370cd" stroke-width="1.5"/><rect x="295.0" y="932" width="12" height="6" fill="#2370cd"/>
+<rect x="369.5" y="926.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="926.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="926.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="926.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="926.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="936" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0.5</text>
+<text x="22" y="953" font-size="11.5" fill="#191919">50. Kansas</text>
+<rect x="221.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="943.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="953" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0</text>
+<rect x="16" y="958" width="746" height="17" fill="#f6f6f6"/>
+<text x="22" y="970" font-size="11.5" fill="#191919">50. New Hampshire</text>
+<rect x="221.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="295.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="369.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="443.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="517.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="591.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<rect x="665.5" y="960.5" width="11" height="11" rx="2" fill="none" stroke="#b5b5b5" stroke-width="1"/>
+<text x="738" y="970" font-size="11.5" text-anchor="middle" fill="#191919" font-weight="600">0</text>
+<text x="20" y="1031" font-size="10.5" fill="#666666">Source: SquareCosts Research Team, statutes and regulations read Dec 1-2, 2026. Each cell is sourced in homeowner-protection-index-2026.csv.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMDY1ZmQyNC05NmI0LTQ3ZTAtYWEwNi0yOGI4OTkzZTBhYjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGLwScbVTjQSxXaNmUJyAAEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ODNlNWY1Ni1lZjc2LTRlNTQtOWExMy01OTI1NjU5ODM3OWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoF56TTxVqt73FD5JNU8HxrAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg1qcCaQYnQJyE86TU8bbXGAUaOmHii1DY58yV9rthozakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaECdikb95ZU4RQizfnospQQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPFk2A6W4upu2tQOEGQ0Dyxipd7dgdL5qJZLlRmbjs2fZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GbkBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQwNjVmZDI0LTk2YjQtNDdlMC1hYTA2LTI4Yjg5OTNlMGFiMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ4OGQ4ZTM4LTEyMTAtNDIyYi1hZjBkLTM2MGQwYTNhMTcyOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDWpwJpBidAnITzpNTxttcYBRo6YeKLUNjnzJX2u2GjNqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggOYnFosttzsALmETGPo4U/qaD5txVJsQVvz3DHqmGs8GiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCvTOtj2ogwbH3xxkbxgr7D0JyJ6KIe41Zk/msA26z3d0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFm0A9ezHaTFPcN9L7XSuIv1ytL7aTiZeCDZdqEnovynZYWHldOgVdUJLn3Cze94Dj6dQEByVzMJIzsqIfZujXg=</c2pa:manifest></metadata></svg>
