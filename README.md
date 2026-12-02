@@ -1,0 +1,90 @@
+# SquareCosts Open Data: US residential construction rules, permit offices and housing stock
+
+An open, source-linked dataset about the rules and conditions that shape the cost of home construction and renovation
+in the 50 US states and Washington, DC. Every row points to an official source (statute, regulation, state agency,
+city building department or federal dataset) and carries the date it was last checked.
+
+Published by the **SquareCosts Research Team** ([squarecosts.com](https://squarecosts.com), free construction and renovation
+cost calculators), Colchis Lab LLC, Tbilisi, Georgia. Contact: Gigi Kotrikadze (co-founder).
+
+- Version: 1.0.0 (snapshot of 2026-12-02)
+- License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- Coverage: 50 states + DC, plus a small federal layer
+
+## Files
+
+| File | Rows | What it holds |
+|---|---|---|
+| `data/us-state-construction-rules.csv` | 274 | Contractor licensing thresholds and boards, residential and energy code editions, owner-builder and permit rules, sales tax treatment of construction work, home-improvement contract and cancellation rules, recovery funds, design climate values (frost depth, snow, wind, seismic, ice barrier) by state, plus 4 federal rules |
+| `data/us-city-permit-offices.csv` | 351 | Building permit office for US places with 100,000+ people (ACS 2024 5-year) and every state capital: official URL, extra official pages, residential code edition where the city states it, local notes |
+| `data/us-state-housing-stock-acs2024.csv` | 51 | Housing stock by state from the Census American Community Survey 2024 1-year: median year built, median home value, owner share, share of homes built before 1980, before 1940 and after 2000, detached and mobile-home share, main heating fuel |
+| `data/us-state-hazard-ratings-fema-nri-2025.csv` | 51 | FEMA National Risk Index (December 2025 release): expected annual loss rating and expected annual building loss (million USD) by hazard: hail, hurricane, tornado, strong wind, winter weather, ice storm, cold wave, heat wave, wildfire, earthquake, coastal and inland flooding |
+
+## Columns
+
+### us-state-construction-rules.csv
+| Column | Meaning |
+|---|---|
+| `id` | Stable row id (`<region>-<number>`) |
+| `region`, `region_name` | Two-letter state code (or `US` for federal rules) and name |
+| `category` | Licensing, Codes, Permits, Taxes, Consumer protection, Design climate |
+| `topic` | Short topic name |
+| `fact` | The rule in plain English, with statute or rule numbers in brackets |
+| `sources` | Official URLs, separated by ` ; ` |
+| `how_to_read` | Where in the source the fact sits (section, table), when useful |
+| `changes_when` | What changes it (law change, code adoption cycle, rulemaking) |
+| `last_checked` | Date the source was last read (YYYY-MM-DD) |
+
+### us-city-permit-offices.csv
+`state`, `state_name`, `city`, `state_capital` (yes/no), `population_thousands` (ACS 2024 5-year; "under 100" for small capitals),
+`permit_office_url`, `other_official_urls`, `permit_office_notes`, `residential_code_edition` (only where the city states it),
+`local_notes`, `last_checked`.
+
+### us-state-housing-stock-acs2024.csv
+`state`, `state_name`, `median_year_built` (B25035), `median_home_value` (USD, B25077), `owner_pct` (B25003),
+`pre1980_pct`, `pre1940_pct`, `post2000_pct` (B25034), `detached_pct`, `mobile_pct` (B25024),
+`heat_gas_pct`, `heat_elec_pct`, `heat_oil_pct`, `heat_propane_pct` (B25040). Percentages are shares of occupied or total
+housing units as defined by each ACS table.
+
+### us-state-hazard-ratings-fema-nri-2025.csv
+`State`, then for each hazard `<hazard>_rating` (FEMA rating relative to all states: Very Low to Very High, or "Not Applicable /
+Insufficient Data") and `<hazard>_bldg_loss_musd` (expected annual building loss, million USD, rounded), and `overall_eal_rating`.
+A rating is a relative measure of expected loss, not a forecast.
+
+## Method
+
+1. **Source first.** For each state we keep a source map: for every topic, the official page, how to read it, how often it
+   changes and when we last checked it. A fact enters the dataset only if it has an official source ("no source, no fact").
+2. **Stable rules only.** The rules file holds things that change by law, rulemaking or code adoption, not by market:
+   licensing thresholds, code editions, tax treatment, contract rules, design climate values. Prices, wages, fees and tax
+   rates are left out on purpose because they change too often to publish as a static file.
+3. **Primary sources.** Statutes and regulations (state legislature sites, Cornell LII, Justia for statute text), state
+   licensing boards, revenue departments, attorney general consumer pages, city building departments, the DOE Building Energy
+   Codes Program, FEMA and the Census Bureau (via the Census Reporter API).
+4. **Open items left out.** Anything we could not confirm against an official text on the check date (marked "to confirm" or
+   "to read" in our working notes) is not in this release. Coverage therefore differs by state; it will grow in later versions.
+5. **Design climate values** come from local building departments' IRC Table R301.2(1) sheets or state rules. They are
+   examples for named cities and counties, not statewide values, unless the row says the state sets them.
+
+## Limits
+
+- This is research, not legal advice. Laws change; check the linked source before you rely on a row.
+- City rows link to the permit office; local fees and timelines are not included.
+- Federal and state energy rebate programs (IRA HOMES/HEAR) change monthly and are not included. The federal 25C, 25D and
+  45L credits have ended (see the `US` rows).
+
+## How to cite
+
+SquareCosts Research Team (2026). *SquareCosts Open Data: US residential construction rules, permit offices and housing stock*
+(Version 1.0.0) [Data set]. Colchis Lab LLC. https://squarecosts.com
+
+A DOI is added here once the Zenodo record is live.
+
+## Related
+
+- [SquareCosts](https://squarecosts.com): construction and renovation cost calculators for the US, Canada and Australia,
+  which use these rules on state pages.
+- [colchislab/squarecosts-calculators](https://github.com/colchislab/squarecosts-calculators): embeddable calculators and
+  regional material price factors (CC BY 4.0).
+
+Corrections are welcome: open an issue with the row `id` and the official source.

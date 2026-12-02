@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "SquareCosts Open Data: US residential construction rules, permit offices and housing stock"
+version: 1.0.0
+date-released: 2026-12-02
+license: CC-BY-4.0
+authors:
+  - name: "SquareCosts Research Team"
+  - family-names: Kotrikadze
+    given-names: Gigi
+    affiliation: "Colchis Lab LLC"
+url: "https://squarecosts.com"
+repository-code: "https://github.com/colchislab/squarecosts-open-data"
+keywords:
+  - construction
+  - building codes
+  - contractor licensing
+  - building permits
+  - housing
+  - home improvement
+  - united states

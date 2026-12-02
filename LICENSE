@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Colchis Lab LLC (SquareCosts Research Team)
+
+The data in this repository is licensed under the Creative Commons Attribution 4.0
+International License. You are free to share and adapt it for any purpose, including
+commercially, as long as you give appropriate credit ("SquareCosts Research Team,
+squarecosts.com"), provide a link to the license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party data included:
+- us-state-housing-stock-acs2024.csv: derived from U.S. Census Bureau, American Community
+  Survey 2024 1-year estimates (public domain), retrieved via the Census Reporter API.
+- us-state-hazard-ratings-fema-nri-2025.csv: derived from FEMA National Risk Index,
+  December 2025 release (public domain).

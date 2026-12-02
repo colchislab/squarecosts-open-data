@@ -1,0 +1,18 @@
+{
+  "title": "SquareCosts Open Data: US residential construction rules, permit offices and housing stock",
+  "upload_type": "dataset",
+  "description": "<p>An open, source-linked dataset about the rules and conditions that shape the cost of home construction and renovation in the 50 US states and Washington, DC: contractor licensing thresholds and boards, residential and energy code editions, owner-builder and permit rules, sales tax treatment of construction work, home-improvement contract and cancellation rules, recovery funds and design climate values (274 rows, each with official source URLs and a check date); building permit offices for 351 US places with 100,000+ people and every state capital; housing stock by state (Census ACS 2024) and natural hazard ratings by state (FEMA National Risk Index, December 2025).</p><p>Published by the SquareCosts Research Team (<a href=\"https://squarecosts.com\">squarecosts.com</a>), Colchis Lab LLC. Research, not legal advice: check the linked source before relying on a row.</p>",
+  "creators": [
+    {"name": "SquareCosts Research Team", "affiliation": "Colchis Lab LLC"}
+  ],
+  "contributors": [
+    {"name": "Kotrikadze, Gigi", "affiliation": "Colchis Lab LLC", "type": "ContactPerson"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["construction", "building codes", "contractor licensing", "building permits", "housing", "home improvement", "renovation", "United States", "FEMA National Risk Index", "American Community Survey"],
+  "related_identifiers": [
+    {"identifier": "https://squarecosts.com", "relation": "isDocumentedBy", "resource_type": "other"}
+  ],
+  "language": "eng"
+}
