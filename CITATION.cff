@@ -10,6 +10,7 @@ authors:
   - family-names: Kotrikadze
     given-names: Gigi
     affiliation: "Colchis Lab LLC"
+doi: 10.5281/zenodo.24744752
 url: "https://squarecosts.com"
 repository-code: "https://github.com/colchislab/squarecosts-open-data"
 keywords:

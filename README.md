@@ -1,5 +1,7 @@
 # SquareCosts Open Data: US residential construction rules, permit offices and housing stock
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24744752.svg)](https://doi.org/10.5281/zenodo.24744752) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 An open, source-linked dataset about the rules and conditions that shape the cost of home construction and renovation
 in the 50 US states and Washington, DC. Every row points to an official source (statute, regulation, state agency,
 city building department or federal dataset) and carries the date it was last checked.
@@ -76,9 +78,10 @@ A rating is a relative measure of expected loss, not a forecast.
 ## How to cite
 
 SquareCosts Research Team (2026). *SquareCosts Open Data: US residential construction rules, permit offices and housing stock*
-(Version 1.0.0) [Data set]. Colchis Lab LLC. https://squarecosts.com
+(Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24744753
 
-A DOI is added here once the Zenodo record is live.
+To cite all versions (always resolves to the latest), use the concept DOI
+[10.5281/zenodo.24744752](https://doi.org/10.5281/zenodo.24744752).
 
 ## Related
 
