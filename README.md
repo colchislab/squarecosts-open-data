@@ -50,7 +50,7 @@ data studio. Contact: Gigi Kotrikadze (co-founder).
 housing units as defined by each ACS table.
 
 ### us-state-hazard-ratings-fema-nri-2025.csv
-`State`, then for each hazard `<hazard>_rating` (FEMA rating relative to all states: Very Low to Very High, or "Not Applicable /
+`state`, then for each hazard `<hazard>_rating` (FEMA rating relative to all states: Very Low to Very High, or "Not Applicable /
 Insufficient Data") and `<hazard>_bldg_loss_musd` (expected annual building loss, million USD, rounded), and `overall_eal_rating`.
 A rating is a relative measure of expected loss, not a forecast.
 
