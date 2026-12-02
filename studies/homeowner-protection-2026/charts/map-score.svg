@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="834" height="646" viewBox="0 0 834 646" font-family="Inter, DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="834" height="646" fill="#ffffff"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#191919">How many of 7 homeowner protections each state has in law</text>
+<text x="20" y="58" font-size="13" fill="#666666">Statewide statutes and rules in force on Dec 2, 2026. Licence and written contract count 0, 0.5 or 1; the other five count 0 or 1.</text>
+<rect x="20" y="80" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="49.0" y="105" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">AK</text>
+<text x="49.0" y="124" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="702" y="80" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="731.0" y="105" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">ME</text>
+<text x="731.0" y="124" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="640" y="142" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="669.0" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">VT</text>
+<text x="669.0" y="186" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="702" y="142" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="731.0" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">NH</text>
+<text x="731.0" y="186" font-size="13" text-anchor="middle" fill="#191919">0</text>
+<rect x="82" y="204" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="111.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">WA</text>
+<text x="111.0" y="248" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="144" y="204" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="173.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">ID</text>
+<text x="173.0" y="248" font-size="13" text-anchor="middle" fill="#191919">0.5</text>
+<rect x="206" y="204" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="235.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">MT</text>
+<text x="235.0" y="248" font-size="13" text-anchor="middle" fill="#191919">0.5</text>
+<rect x="268" y="204" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="297.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">ND</text>
+<text x="297.0" y="248" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="330" y="204" width="58" height="58" rx="4" fill="#0e3d7e"/>
+<text x="359.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">MN</text>
+<text x="359.0" y="248" font-size="13" text-anchor="middle" fill="#ffffff">4</text>
+<rect x="392" y="204" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="421.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">IL</text>
+<text x="421.0" y="248" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="454" y="204" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="483.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">WI</text>
+<text x="483.0" y="248" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="516" y="204" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="545.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">MI</text>
+<text x="545.0" y="248" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="578" y="204" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="607.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">NY</text>
+<text x="607.0" y="248" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="640" y="204" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="669.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">RI</text>
+<text x="669.0" y="248" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="702" y="204" width="58" height="58" rx="4" fill="#0e3d7e"/>
+<text x="731.0" y="229" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">MA</text>
+<text x="731.0" y="248" font-size="13" text-anchor="middle" fill="#ffffff">4</text>
+<rect x="82" y="266" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="111.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">OR</text>
+<text x="111.0" y="310" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="144" y="266" width="58" height="58" rx="4" fill="#0e3d7e"/>
+<text x="173.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">NV</text>
+<text x="173.0" y="310" font-size="13" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="206" y="266" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="235.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">WY</text>
+<text x="235.0" y="310" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="268" y="266" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="297.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">SD</text>
+<text x="297.0" y="310" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="330" y="266" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="359.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">IA</text>
+<text x="359.0" y="310" font-size="13" text-anchor="middle" fill="#191919">0.5</text>
+<rect x="392" y="266" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="421.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">IN</text>
+<text x="421.0" y="310" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="454" y="266" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="483.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">OH</text>
+<text x="483.0" y="310" font-size="13" text-anchor="middle" fill="#191919">0.5</text>
+<rect x="516" y="266" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="545.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">PA</text>
+<text x="545.0" y="310" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="578" y="266" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="607.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">NJ</text>
+<text x="607.0" y="310" font-size="13" text-anchor="middle" fill="#191919">1.5</text>
+<rect x="640" y="266" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="669.0" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">CT</text>
+<text x="669.0" y="310" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="82" y="328" width="58" height="58" rx="4" fill="#0e3d7e"/>
+<text x="111.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">CA</text>
+<text x="111.0" y="372" font-size="13" text-anchor="middle" fill="#ffffff">6</text>
+<rect x="144" y="328" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="173.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">UT</text>
+<text x="173.0" y="372" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="206" y="328" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="235.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">CO</text>
+<text x="235.0" y="372" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="268" y="328" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="297.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">NE</text>
+<text x="297.0" y="372" font-size="13" text-anchor="middle" fill="#191919">1.5</text>
+<rect x="330" y="328" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="359.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">MO</text>
+<text x="359.0" y="372" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="392" y="328" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="421.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">KY</text>
+<text x="421.0" y="372" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="454" y="328" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="483.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">WV</text>
+<text x="483.0" y="372" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="516" y="328" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="545.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">VA</text>
+<text x="545.0" y="372" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="578" y="328" width="58" height="58" rx="4" fill="#0e3d7e"/>
+<text x="607.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">MD</text>
+<text x="607.0" y="372" font-size="13" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="640" y="328" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="669.0" y="353" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">DE</text>
+<text x="669.0" y="372" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="144" y="390" width="58" height="58" rx="4" fill="#0e3d7e"/>
+<text x="173.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">AZ</text>
+<text x="173.0" y="434" font-size="13" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="206" y="390" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="235.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">NM</text>
+<text x="235.0" y="434" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="268" y="390" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="297.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">KS</text>
+<text x="297.0" y="434" font-size="13" text-anchor="middle" fill="#191919">0</text>
+<rect x="330" y="390" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="359.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">AR</text>
+<text x="359.0" y="434" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="392" y="390" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="421.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">TN</text>
+<text x="421.0" y="434" font-size="13" text-anchor="middle" fill="#191919">1.5</text>
+<rect x="454" y="390" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="483.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">NC</text>
+<text x="483.0" y="434" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="516" y="390" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="545.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">SC</text>
+<text x="545.0" y="434" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="578" y="390" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="607.0" y="415" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">DC</text>
+<text x="607.0" y="434" font-size="13" text-anchor="middle" fill="#ffffff">2.5</text>
+<rect x="268" y="452" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="297.0" y="477" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">OK</text>
+<text x="297.0" y="496" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="330" y="452" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="359.0" y="477" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">LA</text>
+<text x="359.0" y="496" font-size="13" text-anchor="middle" fill="#191919">0.5</text>
+<rect x="392" y="452" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="421.0" y="477" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">MS</text>
+<text x="421.0" y="496" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="454" y="452" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="483.0" y="477" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">AL</text>
+<text x="483.0" y="496" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="516" y="452" width="58" height="58" rx="4" fill="#84b9f3"/>
+<text x="545.0" y="477" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">GA</text>
+<text x="545.0" y="496" font-size="13" text-anchor="middle" fill="#191919">2</text>
+<rect x="20" y="514" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="49.0" y="539" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">HI</text>
+<text x="49.0" y="558" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="268" y="514" width="58" height="58" rx="4" fill="#cce3fd"/>
+<text x="297.0" y="539" font-size="14" font-weight="700" text-anchor="middle" fill="#191919">TX</text>
+<text x="297.0" y="558" font-size="13" text-anchor="middle" fill="#191919">1</text>
+<rect x="578" y="514" width="58" height="58" rx="4" fill="#2370cd"/>
+<text x="607.0" y="539" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">FL</text>
+<text x="607.0" y="558" font-size="13" text-anchor="middle" fill="#ffffff">3</text>
+<text x="20" y="602" font-size="13" fill="#191919" font-weight="600">Score</text>
+<rect x="80" y="590" width="18" height="18" rx="3" fill="#cce3fd"/><text x="104" y="604" font-size="13" fill="#191919">0 to 1</text>
+<rect x="200" y="590" width="18" height="18" rx="3" fill="#84b9f3"/><text x="224" y="604" font-size="13" fill="#191919">1.5 to 2</text>
+<rect x="320" y="590" width="18" height="18" rx="3" fill="#2370cd"/><text x="344" y="604" font-size="13" fill="#191919">2.5 to 3</text>
+<rect x="440" y="590" width="18" height="18" rx="3" fill="#0e3d7e"/><text x="464" y="604" font-size="13" fill="#191919">4 to 6</text>
+<text x="20" y="632" font-size="11" fill="#666666">Source: SquareCosts Research Team (squarecosts.com) review of state law. Data, CC BY 4.0: github.com/colchislab/squarecosts-open-data</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMDcxMjRhNS0yZmYwLTRkYWEtODBlOC1jY2MxY2IzODEwZTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCrM1Bh2KBnXTnqwzxHtJ0kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplYjVjMjUzZi1kMGMyLTRkNTAtOGUyNi0xYjc4NTk4Y2ViNWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorqKqcnM75y66pjH0cHo+LQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggmdnrsQ+YrFrIZ4bWFfn0GvWEiwScT306TfkIbNPAQUWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBoca+fS/UEOJtQD7Hb3WC8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJHUPAbTY/igFD7nkU0U9OMffaAhsq4QDDd40NY+YaH3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTh3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQwNzEyNGE1LTJmZjAtNGRhYS04MGU4LWNjYzFjYjM4MTBlMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE5MjEyNzYxLTY0YWItNDc4Yy04MThhLTZjMTJjZGJhN2U2N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCZ2euxD5isWshnhtYV+fQa9YSLBJxPfTpN+Qhs08BBRaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggXdDg7frqDg8q90XFaqHxn8xA7sx5ssRQHisVHWt8UIaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg8NlTUfFs6Zr4Revk7lovMY89xEST0Osa2NVfMWcsRvN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDC9K3ohBQJ5A1Owr15G43G/GqRDCC1PdNwMqwRRMxq3KdO6wZXwpFtlZzjWUIZRYYZPOU+xwxMx0ouIXkzxRgU=</c2pa:manifest></metadata></svg>

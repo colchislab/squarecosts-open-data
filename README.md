@@ -10,7 +10,7 @@ Published by the **SquareCosts Research Team** ([squarecosts.com](https://square
 cost calculators) at [Colchis Lab](https://colchislab.com) (Colchis Lab LLC, Tbilisi, Georgia), a web development and
 data studio. Contact: Gigi Kotrikadze (co-founder).
 
-- Version: 1.0.0 (snapshot of 2026-12-02)
+- Version: 1.1.0 (2026-12-02: adds the homeowner-protection study)
 - License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 - Coverage: 50 states + DC, plus a small federal layer
 
@@ -22,6 +22,21 @@ data studio. Contact: Gigi Kotrikadze (co-founder).
 | `data/us-city-permit-offices.csv` | 351 | Building permit office for US places with 100,000+ people (ACS 2024 5-year) and every state capital: official URL, extra official pages, residential code edition where the city states it, local notes |
 | `data/us-state-housing-stock-acs2024.csv` | 51 | Housing stock by state from the Census American Community Survey 2024 1-year: median year built, median home value, owner share, share of homes built before 1980, before 1940 and after 2000, detached and mobile-home share, main heating fuel |
 | `data/us-state-hazard-ratings-fema-nri-2025.csv` | 51 | FEMA National Risk Index (December 2025 release): expected annual loss rating and expected annual building loss (million USD) by hazard: hail, hurricane, tornado, strong wind, winter weather, ice storm, cold wave, heat wave, wildfire, earthquake, coastal and inland flooding |
+
+## Studies
+
+### Who protects homeowners from bad contractors? A 50-state review of the law (2026)
+A ranking of all 50 states and DC on seven protections that state law gives homeowners who hire a remodeling or repair
+contractor: competency licence, written contract, deposit protection, recovery fund, storm-repair cancel right, contractor
+bond and a door-to-door cancel period longer than 3 days. Every point links to the statute or state agency page.
+No state has all seven; California has 6; Kansas and New Hampshire have 0. About 1 in 3 Americans live in a state with no
+statewide licence or registration for general or remodeling contractors.
+
+- Report: [`studies/homeowner-protection-2026/`](studies/homeowner-protection-2026/) (also as PDF)
+- Data: [`homeowner-protection-index-2026.csv`](studies/homeowner-protection-2026/homeowner-protection-index-2026.csv) (51 rows)
+- On the web: [squarecosts.com/blog/contractor-laws-by-state/](https://squarecosts.com/blog/contractor-laws-by-state/)
+
+[![Map: how many of 7 homeowner protections each state has](studies/homeowner-protection-2026/charts/map-score.png)](studies/homeowner-protection-2026/)
 
 ## Columns
 
@@ -79,7 +94,7 @@ A rating is a relative measure of expected loss, not a forecast.
 ## How to cite
 
 SquareCosts Research Team (2026). *SquareCosts Open Data: US residential construction rules, permit offices and housing stock*
-(Version 1.0.0) [Data set]. Colchis Lab LLC. Zenodo. https://doi.org/10.5281/zenodo.24744753
+(Version 1.1.0) [Data set]. Colchis Lab LLC. Zenodo. https://doi.org/10.5281/zenodo.24744752
 
 To cite all versions (always resolves to the latest), use the concept DOI
 [10.5281/zenodo.24744752](https://doi.org/10.5281/zenodo.24744752).
