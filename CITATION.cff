@@ -7,9 +7,11 @@ date-released: 2026-12-02
 license: CC-BY-4.0
 authors:
   - name: "SquareCosts Research Team"
+    website: "https://squarecosts.com"
   - family-names: Kotrikadze
     given-names: Gigi
     affiliation: "Colchis Lab LLC"
+    website: "https://colchislab.com"
 doi: 10.5281/zenodo.24744752
 url: "https://squarecosts.com"
 repository-code: "https://github.com/colchislab/squarecosts-open-data"

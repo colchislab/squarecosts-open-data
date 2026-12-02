@@ -7,7 +7,8 @@ in the 50 US states and Washington, DC. Every row points to an official source (
 city building department or federal dataset) and carries the date it was last checked.
 
 Published by the **SquareCosts Research Team** ([squarecosts.com](https://squarecosts.com), free construction and renovation
-cost calculators), Colchis Lab LLC, Tbilisi, Georgia. Contact: Gigi Kotrikadze (co-founder).
+cost calculators) at [Colchis Lab](https://colchislab.com) (Colchis Lab LLC, Tbilisi, Georgia), a web development and
+data studio. Contact: Gigi Kotrikadze (co-founder).
 
 - Version: 1.0.0 (snapshot of 2026-12-02)
 - License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
@@ -78,13 +79,14 @@ A rating is a relative measure of expected loss, not a forecast.
 ## How to cite
 
 SquareCosts Research Team (2026). *SquareCosts Open Data: US residential construction rules, permit offices and housing stock*
-(Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24744753
+(Version 1.0.0) [Data set]. Colchis Lab LLC. Zenodo. https://doi.org/10.5281/zenodo.24744753
 
 To cite all versions (always resolves to the latest), use the concept DOI
 [10.5281/zenodo.24744752](https://doi.org/10.5281/zenodo.24744752).
 
 ## Related
 
+- [Colchis Lab](https://colchislab.com): the studio that builds and maintains SquareCosts and this dataset.
 - [SquareCosts](https://squarecosts.com): construction and renovation cost calculators for the US, Canada and Australia,
   which use these rules on state pages.
 - [colchislab/squarecosts-calculators](https://github.com/colchislab/squarecosts-calculators): embeddable calculators and
