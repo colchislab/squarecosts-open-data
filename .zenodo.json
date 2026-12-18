@@ -1,7 +1,7 @@
 {
   "title": "SquareCosts Open Data: US residential construction rules, permit offices and housing stock",
   "upload_type": "dataset",
-  "description": "<p>An open, source-linked dataset about the rules and conditions that shape the cost of home construction and renovation in the 50 US states and Washington, DC: contractor licensing thresholds and boards, residential and energy code editions, owner-builder and permit rules, sales tax treatment of construction work, home-improvement contract and cancellation rules, recovery funds and design climate values (274 rows, each with official source URLs and a check date); building permit offices for 351 US places with 100,000+ people and every state capital; housing stock by state (Census ACS 2024) and natural hazard ratings by state (FEMA National Risk Index, December 2025).</p><p>Version 1.1.0 adds a study: <em>Who protects homeowners from bad contractors? A 50-state review of the law (2026)</em>, a statute-sourced ranking of the 50 states and DC on seven homeowner protections (licence, written contract, deposit protection, recovery fund, storm-repair cancel right, bond, longer cooling-off), with report, PDF, charts and data.</p><p>Published by the SquareCosts Research Team (<a href=\"https://squarecosts.com\">squarecosts.com</a>), <a href=\"https://colchislab.com\">Colchis Lab LLC</a>. Research, not legal advice: check the linked source before relying on a row.</p>",
+  "description": "<p>An open, source-linked dataset about the rules and conditions that shape the cost of home construction and renovation in the 50 US states and Washington, DC: contractor licensing thresholds and boards, residential and energy code editions, owner-builder and permit rules, sales tax treatment of construction work, home-improvement contract and cancellation rules, recovery funds and design climate values (274 rows, each with official source URLs and a check date); building permit offices for 351 US places with 100,000+ people and every state capital; housing stock by state (Census ACS 2025 1-year, plus the 2024 file for comparison) and natural hazard ratings by state (FEMA National Risk Index, December 2025).</p><p>Version 1.2.0 (2026-12-18) adds state housing stock from the ACS 2025 1-year release. Version 1.1.0 added a study: <em>Who protects homeowners from bad contractors? A 50-state review of the law (2026)</em>, a statute-sourced ranking of the 50 states and DC on seven homeowner protections (licence, written contract, deposit protection, recovery fund, storm-repair cancel right, bond, longer cooling-off), with report, PDF, charts and data.</p><p>Published by the SquareCosts Research Team (<a href=\"https://squarecosts.com\">squarecosts.com</a>), <a href=\"https://colchislab.com\">Colchis Lab LLC</a>. Research, not legal advice: check the linked source before relying on a row.</p>",
   "creators": [
     {
       "name": "SquareCosts Research Team",
@@ -50,5 +50,5 @@
     }
   ],
   "language": "eng",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
