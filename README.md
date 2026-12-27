@@ -10,7 +10,7 @@ Published by the **SquareCosts Research Team** ([squarecosts.com](https://square
 cost calculators) at [Colchis Lab](https://colchislab.com) (Colchis Lab LLC, Tbilisi, Georgia), a web development and
 data studio. Contact: Gigi Kotrikadze (co-founder).
 
-- Version: 1.2.1 (2026-12-27: corrects nine states in the homeowner-protection study and 27 rows of the construction rules; details in the study's [Corrections section](studies/homeowner-protection-2026/README.md#corrections)). Earlier: 1.2.0 (2026-12-18) added state housing stock from the Census ACS 2025 1-year release; the ACS 2024 file stays for comparison; 1.1.0 (2026-12-02) added the homeowner-protection study
+- Version: 1.2.1 (2026-12-27: corrects nine states in the homeowner-protection study and 29 rows of the construction rules; details in the study's [Corrections section](studies/homeowner-protection-2026/README.md#corrections)). Earlier: 1.2.0 (2026-12-18) added state housing stock from the Census ACS 2025 1-year release; the ACS 2024 file stays for comparison; 1.1.0 (2026-12-02) added the homeowner-protection study
 - License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 - Coverage: 50 states + DC, plus a small federal layer
 

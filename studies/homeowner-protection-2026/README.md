@@ -8,8 +8,8 @@ Law as read on December 2, 2026; corrected on December 26 and 27, 2026 (see Corr
 We read the statutes and regulations of all 50 states and the District of Columbia and asked one question: when a homeowner hires a contractor to repair or remodel an existing home, which of seven basic protections does state law guarantee?
 
 - **No state has all seven.** California has the most (6). The median state has 2.
-- **About 1 in 3 Americans (33%) live in the 15 states with no statewide license or registration for general or remodeling contractors.** They include Texas, New York, Illinois, Ohio and Colorado. Some cities and counties fill the gap; the state does not.
-- **Only 20 states require a license with an exam or required pre-license course** for ordinary remodeling work. Another 16 states and D.C. require registration only, or a license only for large jobs.
+- **About 1 in 3 Americans (33%) live in the 14 states with no statewide license or registration for general or remodeling contractors.** They include Texas, New York, Illinois, Ohio and Colorado. Some cities and counties fill the gap; the state does not.
+- **Only 20 states require a license or registration with an exam or a required course** for ordinary remodeling work. Another 16 states and D.C. ask for a registration or a license without a test, or license only large jobs.
 - **73% of Americans live in a state with no recovery fund** that pays homeowners when a contractor takes the money and a court judgment cannot be collected. 12 states have one.
 - **40 states and D.C. set no general limit on deposits** and do not require them to be held in escrow or a trust account. Ohio limits them only on contracts over $25,000, Arizona only for pools and storm repairs.
 - **Storm repair is the fastest-moving area.** 25 states now let homeowners cancel a storm or insurance-funded repair contract after the insurer denies the claim, or give a longer storm cooling-off period. Recent additions: North Carolina (2024), Florida (2024), Arizona (2026). Wisconsin's 2025 Act 230 took effect December 1, 2026.
@@ -19,7 +19,7 @@ We read the statutes and regulations of all 50 states and the District of Columb
 
 | # | Protection | What earns the point |
 |---|---|---|
-| 1 | License | Statewide license with an exam or required pre-license course for remodeling contractors. Half point: registration only, a license that starts above $10,000 or covers only very large alterations, or (Wisconsin) a certificate only for whoever pulls the building permit. |
+| 1 | License | Statewide license or registration with an exam or a required course for remodeling contractors. Half point: a registration or a license without an exam or course, a license that starts above $10,000 or covers only very large alterations, or (Wisconsin) a certificate only for whoever pulls the building permit. |
 | 2 | Written contract | State law requires a written home-improvement contract. Half point: a rule that starts above $10,000 (Ohio: over $25,000). |
 | 3 | Deposit protection | Statute caps the down payment, or requires deposits to be held in escrow or a trust account, or bonded. Half point: only on contracts over $25,000 (Ohio). A limit for one kind of work only (Arizona: pools and storm repairs) gets no point, and neither does a law that only calls contractor payments trust funds without asking for a separate account. |
 | 4 | Recovery fund | A state fund currently pays homeowners who cannot collect from a contractor. |
@@ -65,15 +65,15 @@ Shares count the full points only. Population: US Census Bureau, Vintage 2025 st
 ## What the findings mean for a homeowner
 
 1. Where you live decides how much the law does for you. A homeowner in California or Maryland can check a state license, gets a written contract by law, and has a deposit limit. A homeowner in Kansas or New Hampshire gets none of these from the state.
-2. In 15 states, "licensed" may mean nothing at the state level. Ask which city or county license the contractor holds, and check it.
+2. In 14 states, "licensed" may mean nothing at the state level. Ask which city or county license the contractor holds, and check it.
 3. In 38 states and D.C. there is no state fund to fall back on. A large deposit to an unbonded contractor can be very hard to get back. Where the law sets no deposit limit, keep the deposit small and pay as work is done.
-4. After a storm, ask whether your state lets you cancel when the insurer says no. In 25 states and D.C. it does not.
+4. After a storm, ask whether your state lets you cancel a repair contract, for example when the insurer says no. In 25 states and D.C. it gives no such right (Virginia starts one on January 1, 2027).
 
 ## Method
 
 - Statewide law only: statutes and regulations in force on December 2, 2026. City and county rules (for example New York City, Chicago, Johnson County, Kansas) and state laws that apply only in some counties (Tennessee) are noted but not scored.
 - "No source, no point." Each point is backed by an official statute, regulation or state agency page. Secondary sources were used only to find the law.
-- A 0 means we searched the state code and agency pages and found nothing. It is the weakest claim in the study: six of the nine scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
+- A 0 means we searched the state code and agency pages and found no rule that covers home improvement work in general; rules for a single trade, such as roofers in Kansas, Oklahoma and Illinois or pools in Arizona, are in the notes but not scored. It is the weakest claim in the study: six of the nine scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
 - Independent second reading: the lowest-scoring nine states and the 13 largest or top-ranked states were re-checked separately. That changed four cells (Ohio contract to 0.5; Michigan contract to 1; California and New York storm right to 1; Kansas confirmed).
 - Robustness: scoring the license as 0/1 (registration counts) or leaving out the storm item keeps the same four states on top: California, Arizona, Maryland and Nevada (without the storm item Massachusetts is level with Arizona). Kansas and New Hampshire stay at 0 in both; without the storm item Colorado, Kentucky, Missouri, Oklahoma, South Dakota and Wyoming fall to 0 too. Both alternative scores are in the CSV.
 
