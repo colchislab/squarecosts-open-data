@@ -29,7 +29,7 @@ data studio. Contact: Gigi Kotrikadze (co-founder).
 ### Who protects homeowners from bad contractors? A 50-state review of the law (2026)
 A ranking of all 50 states and DC on seven protections that state law gives homeowners who hire a remodeling or repair
 contractor: competency license, written contract, deposit protection, recovery fund, storm-repair cancel right, contractor
-bond and a door-to-door cancel period longer than 3 days. Every point links to the statute or state agency page.
+bond and a door-to-door cancel period longer than 3 days. Every state row links to the statutes and state agency pages behind it.
 No state has all seven; California has 6; Kansas and New Hampshire have 0. About 1 in 3 Americans live in a state with no
 statewide license or registration for general or remodeling contractors.
 

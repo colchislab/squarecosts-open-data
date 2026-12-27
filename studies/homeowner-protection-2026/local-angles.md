@@ -4,7 +4,7 @@ One paragraph per state for local reporters. Score out of 7; rank of 51 (50 stat
 
 **Alabama** ranks #5 of 51 with 4 of 7. State law gives homeowners a competency license, a written contract, a recovery fund that pays homeowners, a storm-repair cancel right. Missing: deposit protection, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**Alaska** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a contractor bond, a door-to-door cancel period longer than the federal 3 days. Partial: registration without a test for ordinary remodeling (a license with a test only for new homes and very large alterations). Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right.
+**Alaska** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a contractor bond, a door-to-door cancel period longer than the federal 3 days. Partial: registration without a test for ordinary remodeling (a license with a test only for new homes and very large alterations). Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right.
 
 **Arizona** ranks #2 of 51 with 5 of 7. State law gives homeowners a competency license, a written contract, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond. Missing: deposit protection, a door-to-door cancel period longer than the federal 3 days. Two narrow deposit limits are not scored: 15% for pools and spas, 50% for storm repairs.
 
@@ -14,11 +14,11 @@ One paragraph per state for local reporters. Score out of 7; rank of 51 (50 stat
 
 **Colorado** ranks #38 of 51 with 1 of 7. State law gives homeowners a storm-repair cancel right. Missing: a competency license, a written contract, deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**Connecticut** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a written contract, a recovery fund that pays homeowners. Partial: only registration or a high-threshold license. Missing: deposit protection, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
+**Connecticut** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a written contract, a recovery fund that pays homeowners. Partial: only registration or a high-threshold license. Missing: deposit protection, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
 **Delaware** ranks #38 of 51 with 1 of 7. State law gives homeowners a written contract. Missing: a competency license, deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**District of Columbia** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a written contract, a contractor bond. Partial: only registration or a high-threshold license. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days.
+**District of Columbia** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a written contract, a contractor bond. Partial: only registration or a high-threshold license. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days.
 
 **Florida** ranks #8 of 51 with 3 of 7. State law gives homeowners a competency license, a recovery fund that pays homeowners, a storm-repair cancel right. Missing: a written contract, deposit protection, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
@@ -62,13 +62,13 @@ One paragraph per state for local reporters. Score out of 7; rank of 51 (50 stat
 
 **New Hampshire** ranks #50 of 51 with 0 of 7. State law gives homeowners none of the seven protections in full. Missing: a competency license, a written contract, deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**New Jersey** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a written contract, a contractor bond. Partial: only registration or a high-threshold license. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days. The bond is a compliance bond or similar security, required since 2024. A license with an exam is written into the law but starts only after the new state board adopts its rules.
+**New Jersey** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a written contract, a contractor bond. Partial: only registration or a high-threshold license. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days. The bond is a compliance bond or similar security, required since 2024. A license with an exam is written into the law but starts only after the new state board adopts its rules.
 
 **New Mexico** ranks #25 of 51 with 2 of 7. State law gives homeowners a competency license, a contractor bond. Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days.
 
 **New York** ranks #8 of 51 with 3 of 7. State law gives homeowners a written contract, deposit protection, a storm-repair cancel right. Missing: a competency license, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**North Carolina** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a recovery fund that pays homeowners, a storm-repair cancel right. Partial: only registration or a high-threshold license. Missing: a written contract, deposit protection, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
+**North Carolina** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a recovery fund that pays homeowners, a storm-repair cancel right. Partial: only registration or a high-threshold license. Missing: a written contract, deposit protection, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
 **North Dakota** ranks #25 of 51 with 2 of 7. State law gives homeowners a storm-repair cancel right. Partial: only registration or a high-threshold license, 15 business days for buyers 65 and older to cancel the door-to-door sale of a product (the law does not say whether repair work counts). Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a contractor bond.
 
@@ -78,11 +78,11 @@ One paragraph per state for local reporters. Score out of 7; rank of 51 (50 stat
 
 **Oregon** ranks #8 of 51 with 3 of 7. State law gives homeowners a competency license, a written contract, a contractor bond. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days.
 
-**Pennsylvania** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a written contract, deposit protection. Partial: only registration or a high-threshold license. Missing: a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
+**Pennsylvania** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a written contract, deposit protection. Partial: only registration or a high-threshold license. Missing: a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
 **Rhode Island** ranks #25 of 51 with 2 of 7. State law gives homeowners a competency license, a written contract. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**South Carolina** ranks #8 of 51 with 3 of 7. State law gives homeowners a competency license, a storm-repair cancel right, a contractor bond. Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a door-to-door cancel period longer than the federal 3 days.
+**South Carolina** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a competency license, a storm-repair cancel right. Partial: a bond required only of specialty contractors for jobs over $5,000 (a residential builder can show proof of financial responsibility instead). Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a door-to-door cancel period longer than the federal 3 days.
 
 **South Dakota** ranks #38 of 51 with 1 of 7. State law gives homeowners a storm-repair cancel right. Missing: a competency license, a written contract, deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
@@ -92,14 +92,14 @@ One paragraph per state for local reporters. Score out of 7; rank of 51 (50 stat
 
 **Utah** ranks #25 of 51 with 2 of 7. State law gives homeowners a competency license, a storm-repair cancel right. Missing: a written contract, deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**Vermont** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a written contract, deposit protection. Partial: only registration or a high-threshold license. Missing: a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
+**Vermont** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a written contract, deposit protection. Partial: only registration or a high-threshold license. Missing: a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
 **Virginia** ranks #8 of 51 with 3 of 7. State law gives homeowners a competency license, a written contract, a recovery fund that pays homeowners. Missing: deposit protection, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**Washington** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a recovery fund that pays homeowners, a contractor bond. Partial: only registration or a high-threshold license. Missing: a written contract, deposit protection, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days.
+**Washington** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a recovery fund that pays homeowners, a contractor bond. Partial: only registration or a high-threshold license. Missing: a written contract, deposit protection, a storm-repair cancel right, a door-to-door cancel period longer than the federal 3 days.
 
 **West Virginia** ranks #8 of 51 with 3 of 7. State law gives homeowners a competency license, a written contract, a storm-repair cancel right. Missing: deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**Wisconsin** ranks #16 of 51 with 2.5 of 7. State law gives homeowners a written contract, a storm-repair cancel right. Partial: a certificate (12-hour course) that only the person who pulls the building permit needs. Missing: deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
+**Wisconsin** ranks #15 of 51 with 2.5 of 7. State law gives homeowners a written contract, a storm-repair cancel right. Partial: a certificate (12-hour course) that only the person who pulls the building permit needs. Missing: deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
 **Wyoming** ranks #38 of 51 with 1 of 7. State law gives homeowners a storm-repair cancel right. Missing: a competency license, a written contract, deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.

@@ -1,7 +1,7 @@
 # Who protects homeowners from bad contractors? A 50-state review of the law (2026)
 
 SquareCosts Research Team, Colchis Lab LLC. Reviewed by Gigi Kotrikadze, co-founder.
-Law as read on December 1-2, 2026; corrected on December 26 and 27, 2026 (see Corrections). Also published at [squarecosts.com/blog/contractor-laws-by-state/](https://squarecosts.com/blog/contractor-laws-by-state/).
+Law as read on December 2, 2026; corrected on December 26 and 27, 2026 (see Corrections). Also published at [squarecosts.com/blog/contractor-laws-by-state/](https://squarecosts.com/blog/contractor-laws-by-state/).
 
 ## The short version
 
@@ -11,7 +11,7 @@ We read the statutes and regulations of all 50 states and the District of Columb
 - **About 1 in 3 Americans (33%) live in the 15 states with no statewide license or registration for general or remodeling contractors.** They include Texas, New York, Illinois, Ohio and Colorado. Some cities and counties fill the gap; the state does not.
 - **Only 20 states require a license with an exam or required pre-license course** for ordinary remodeling work. Another 15 states and D.C. require registration only, or a license only for large jobs.
 - **73% of Americans live in a state with no recovery fund** that pays homeowners when a contractor takes the money and a court judgment cannot be collected. 12 states have one.
-- **40 states and D.C. set no limit on deposits** and do not require them to be held in escrow or a trust account. Ohio limits them only on contracts over $25,000.
+- **40 states and D.C. set no general limit on deposits** and do not require them to be held in escrow or a trust account. Ohio limits them only on contracts over $25,000, Arizona only for pools and storm repairs.
 - **Storm repair is the fastest-moving area.** 25 states now let homeowners cancel a storm or insurance-funded repair contract after the insurer denies the claim, or give a longer storm cooling-off period. Recent additions: North Carolina (2024), Florida (2024), Arizona (2026). Wisconsin's 2025 Act 230 took effect December 1, 2026.
 - **Kansas and New Hampshire score 0.** Idaho, Iowa and Montana score 0.5. Texas, the second most populous state, scores 1, like Ohio.
 
@@ -24,7 +24,7 @@ We read the statutes and regulations of all 50 states and the District of Columb
 | 3 | Deposit protection | Statute caps the down payment, or requires deposits to be held in escrow or a trust account, or bonded. Half point: only on contracts over $25,000 (Ohio). A limit for one kind of work only (Arizona: pools and storm repairs) gets no point, and neither does a law that only calls contractor payments trust funds without asking for a separate account. |
 | 4 | Recovery fund | A state fund currently pays homeowners who cannot collect from a contractor. |
 | 5 | Storm-repair cancel right | Homeowner may cancel an insurance-funded storm or roofing repair contract after the insurer denies the claim, or a storm-specific cooling-off longer than 3 days. |
-| 6 | Contractor bond | A surety bond, or a similar security such as a letter of credit, is required of general or remodeling contractors statewide. A bond that is only another way to prove financial strength gets no point. |
+| 6 | Contractor bond | A surety bond, or a similar security such as a letter of credit, is required of general or remodeling contractors statewide. A bond that is only another way to prove financial strength gets no point. Half point: required only of specialty contractors (South Carolina, where a home builder can show proof of financial responsibility instead). |
 | 7 | Longer cooling-off | A door-to-door cancel period longer than the federal 3 business days (for everyone or for seniors). Half point: North Dakota, where the longer period covers the sale of a product. |
 
 Score = sum of points, 0 to 7.
@@ -36,8 +36,8 @@ Score = sum of points, 0 to 7.
 | 1 | California | 6 |
 | 2 | Arizona, Maryland, Nevada | 5 |
 | 5 | Alabama, Massachusetts, Minnesota | 4 |
-| 8 | Florida, Hawaii, Illinois, New York, Oregon, South Carolina, Virginia, West Virginia | 3 |
-| 16 | Alaska, Connecticut, District of Columbia, New Jersey, North Carolina, Pennsylvania, Vermont, Washington, Wisconsin | 2.5 |
+| 8 | Florida, Hawaii, Illinois, New York, Oregon, Virginia, West Virginia | 3 |
+| 15 | Alaska, Connecticut, District of Columbia, New Jersey, North Carolina, Pennsylvania, South Carolina, Vermont, Washington, Wisconsin | 2.5 |
 | 25 | Arkansas, Georgia, Indiana, Maine, Michigan, Mississippi, New Mexico, North Dakota, Rhode Island, Utah | 2 |
 | 35 | Louisiana, Nebraska, Tennessee | 1.5 |
 | 38 | Colorado, Delaware, Kentucky, Missouri, Ohio, Oklahoma, South Dakota, Texas, Wyoming | 1 |
@@ -46,7 +46,7 @@ Score = sum of points, 0 to 7.
 
 ![Map: score by state](charts/map-score.png)
 
-Charts: `charts/map-score.png`, `charts/matrix.png`, `charts/protections-count.png` (SVG versions alongside). PDF: `homeowner-protection-study-2026.pdf`. Full matrix with a source for every cell: `homeowner-protection-index-2026.csv`. One paragraph per state: `local-angles.md`.
+Charts: `charts/map-score.png`, `charts/matrix.png`, `charts/protections-count.png` (SVG versions alongside). PDF: `homeowner-protection-study-2026.pdf`. Full matrix with the sources for every state: `homeowner-protection-index-2026.csv`. One paragraph per state: `local-angles.md`.
 
 ## How many states have each protection
 
@@ -56,8 +56,8 @@ Charts: `charts/map-score.png`, `charts/matrix.png`, `charts/protections-count.p
 | Written contract | 25 (+1 half) | 53% |
 | Competency license | 20 (+16 half) | 45% |
 | Recovery fund | 12 | 27% |
-| Contractor bond | 10 | 24% |
 | Deposit protection | 9 (+1 half) | 36% |
+| Contractor bond | 9 (+1 half) | 22% |
 | Cooling-off longer than 3 days | 4 (+1 half) | 17% |
 
 Shares count the full points only. Population: US Census Bureau, Vintage 2025 state estimates (July 1, 2025).
@@ -66,14 +66,14 @@ Shares count the full points only. Population: US Census Bureau, Vintage 2025 st
 
 1. Where you live decides how much the law does for you. A homeowner in California or Maryland can check a state license, gets a written contract by law, and has a deposit limit. A homeowner in Kansas or New Hampshire gets none of these from the state.
 2. In 15 states, "licensed" may mean nothing at the state level. Ask which city or county license the contractor holds, and check it.
-3. In 38 states and D.C. there is no state fund to fall back on. A large deposit to an unbonded contractor is the main way homeowners lose money. Where the law sets no deposit limit, keep the deposit small and pay as work is done.
+3. In 38 states and D.C. there is no state fund to fall back on. A large deposit to an unbonded contractor can be very hard to get back. Where the law sets no deposit limit, keep the deposit small and pay as work is done.
 4. After a storm, ask whether your state lets you cancel when the insurer says no. In 25 states and D.C. it does not.
 
 ## Method
 
 - Statewide law only: statutes and regulations in force on December 2, 2026. City and county rules (for example New York City, Chicago, Johnson County, Kansas) and state laws that apply only in some counties (Tennessee) are noted but not scored.
 - "No source, no point." Each point is backed by an official statute, regulation or state agency page. Secondary sources were used only to find the law.
-- A 0 means we searched the state code and agency pages and found nothing. It is the weakest claim in the study: five of the seven scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
+- A 0 means we searched the state code and agency pages and found nothing. It is the weakest claim in the study: five of the eight scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
 - Independent second reading: the lowest-scoring nine states and the 13 largest or top-ranked states were re-checked separately. That changed four cells (Ohio contract to 0.5; Michigan contract to 1; California and New York storm right to 1; Ohio's other cells and Kansas confirmed).
 - Robustness: scoring the license as 0/1 (registration counts) or leaving out the storm item keeps the same four states on top: California, Arizona, Maryland and Nevada (without the storm item Massachusetts is level with Arizona). Kansas and New Hampshire stay at 0 in both; without the storm item Colorado, Kentucky, Missouri, Oklahoma, South Dakota and Wyoming fall to 0 too. Both alternative scores are in the CSV.
 
@@ -96,6 +96,7 @@ Version 1.2.1, December 26 and 27, 2026. Version 1.2.0 had these mistakes:
 - **Ohio** limits the down payment to 10% on contracts over $25,000 (Ohio Revised Code 4722.04). Half a point, score 1 instead of 0.5.
 - **Alaska** asks for an exam and a course only for new homes and very large alterations; ordinary remodeling needs a registration. Half a point instead of a full one, score 2.5 instead of 3.
 - **North Dakota**: the 15 days for buyers 65 and older cover the sale of a product, and the law does not say whether repair work counts. Half a point instead of a full one, score 2 instead of 2.5.
+- **South Carolina** requires a bond only of specialty contractors, for jobs over $5,000; a residential builder can show proof of financial responsibility instead (S.C. Code 40-59-220). Half a point instead of a full one, score 2.5 instead of 3.
 - The three cells marked "verify" are settled and stay at 0: Mississippi and Rhode Island ask contractors for insurance, not a bond, and Louisiana repealed its storm-repair cancel right in 2022.
 - Tennessee's home improvement law, which applies in nine counties only, is now described in the notes. The Florida storm rule dates from 2024, not 2025. Wisconsin's half point for the license is a certificate with a 12-hour course, needed only by whoever pulls the building permit.
 - The rule for half points said "over $10,000". It means rules that start above $10,000; a rule that starts at $10,000 or below counts in full.
