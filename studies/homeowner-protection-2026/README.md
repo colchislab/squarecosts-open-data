@@ -74,7 +74,7 @@ Shares count the full points only. Population: US Census Bureau, Vintage 2025 st
 - Statewide law only: statutes and regulations in force on December 2, 2026. City and county rules (for example New York City, Chicago, Johnson County, Kansas) and state laws that apply only in some counties (Tennessee) are noted but not scored.
 - "No source, no point." Each point is backed by an official statute, regulation or state agency page. Secondary sources were used only to find the law.
 - A 0 means we searched the state code and agency pages and found nothing. It is the weakest claim in the study: five of the eight scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
-- Independent second reading: the lowest-scoring nine states and the 13 largest or top-ranked states were re-checked separately. That changed four cells (Ohio contract to 0.5; Michigan contract to 1; California and New York storm right to 1; Ohio's other cells and Kansas confirmed).
+- Independent second reading: the lowest-scoring nine states and the 13 largest or top-ranked states were re-checked separately. That changed four cells (Ohio contract to 0.5; Michigan contract to 1; California and New York storm right to 1; Kansas confirmed).
 - Robustness: scoring the license as 0/1 (registration counts) or leaving out the storm item keeps the same four states on top: California, Arizona, Maryland and Nevada (without the storm item Massachusetts is level with Arizona). Kansas and New Hampshire stay at 0 in both; without the storm item Colorado, Kentucky, Missouri, Oklahoma, South Dakota and Wyoming fall to 0 too. Both alternative scores are in the CSV.
 
 ## Limits
@@ -95,7 +95,7 @@ Version 1.2.1, December 26 and 27, 2026. Version 1.2.0 had these mistakes:
 - **New Jersey** has required a compliance bond or similar security from every registered contractor since January 2024 (P.L. 2023, c. 237). Score 2.5 instead of 1.5.
 - **Ohio** limits the down payment to 10% on contracts over $25,000 (Ohio Revised Code 4722.04). Half a point, score 1 instead of 0.5.
 - **Alaska** asks for an exam and a course only for new homes and very large alterations; ordinary remodeling needs a registration. Half a point instead of a full one, score 2.5 instead of 3.
-- **North Dakota**: the 15 days for buyers 65 and older cover the sale of a product, and the law does not say whether repair work counts. Half a point instead of a full one, score 2 instead of 2.5.
+- **North Dakota**: the 15 business days for buyers 65 and older cover the sale of a product, and the law does not say whether repair work counts. Half a point instead of a full one, score 2 instead of 2.5.
 - **South Carolina** requires a bond only of specialty contractors, for jobs over $5,000; a residential builder can show proof of financial responsibility instead (S.C. Code 40-59-220). Half a point instead of a full one, score 2.5 instead of 3.
 - The three cells marked "verify" are settled and stay at 0: Mississippi and Rhode Island ask contractors for insurance, not a bond, and Louisiana repealed its storm-repair cancel right in 2022.
 - Tennessee's home improvement law, which applies in nine counties only, is now described in the notes. The Florida storm rule dates from 2024, not 2025. Wisconsin's half point for the license is a certificate with a 12-hour course, needed only by whoever pulls the building permit.
