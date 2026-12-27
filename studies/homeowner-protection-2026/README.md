@@ -19,8 +19,8 @@ We read the statutes and regulations of all 50 states and the District of Columb
 
 | # | Protection | What earns the point |
 |---|---|---|
-| 1 | License | Statewide license or registration with an exam or a required course for remodeling contractors. Half point: a registration or a license without an exam or course, a license that starts above $10,000 or covers only very large alterations, or (Wisconsin) a certificate only for whoever pulls the building permit. |
-| 2 | Written contract | State law requires a written home-improvement contract. Half point: a rule that starts above $10,000 (Ohio: over $25,000). |
+| 1 | License | Statewide license or registration with an exam or a required course for remodeling contractors. Half point: a registration or a license without an exam or course, a license with a job price limit higher than $10,000 (a limit of $10,000 or less, as in Alabama and Mississippi, counts in full) or only for very large alterations, or (Wisconsin) a certificate only for whoever pulls the building permit. |
+| 2 | Written contract | State law requires a written home-improvement contract. Half point: a rule with a job price limit higher than $10,000 (Ohio: over $25,000). A limit of $10,000 or less, as in Alabama, counts in full. |
 | 3 | Deposit protection | Statute caps the down payment, or requires deposits to be held in escrow or a trust account, or bonded. Half point: only on contracts over $25,000 (Ohio). A limit for one kind of work only (Arizona: pools and storm repairs) gets no point, and neither does a law that only calls contractor payments trust funds without asking for a separate account. |
 | 4 | Recovery fund | A state fund currently pays homeowners who cannot collect from a contractor. |
 | 5 | Storm-repair cancel right | Homeowner may cancel an insurance-funded storm or roofing repair contract after the insurer denies the claim, or a storm-specific cooling-off longer than 3 days. |
@@ -100,7 +100,7 @@ Version 1.2.1, December 26 and 27, 2026. Version 1.2.0 had these mistakes:
 - **South Carolina** requires a bond only of specialty contractors, for jobs over $5,000; a residential builder can show proof of financial responsibility instead (S.C. Code 40-59-220). Half a point instead of a full one, score 2.5 instead of 3.
 - The three cells marked "verify" are settled and stay at 0: Mississippi and Rhode Island ask contractors for insurance, not a bond, and Louisiana repealed its storm-repair cancel right in 2022.
 - Tennessee's home improvement law, which applies in nine counties only, is now described in the notes. The Florida storm rule dates from 2024, not 2025. Wisconsin's half point for the license is a certificate with a 12-hour course, needed only by whoever pulls the building permit.
-- The rule for half points said "over $10,000". It means rules that start above $10,000; a rule that starts at $10,000 or below counts in full.
+- The rule for half points said "over $10,000". It means rules with a job price limit higher than $10,000; a limit of $10,000 or less, as in Alabama and Mississippi, counts in full.
 
 All zeros for deposits, written contracts, bonds, storm repairs and door-to-door sales were compared again with other published state lists on December 27, 2026. Ranks changed with the scores.
 

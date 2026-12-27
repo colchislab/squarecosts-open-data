@@ -38,7 +38,7 @@ One paragraph per state for local reporters. Score out of 7; rank of 51 (50 stat
 
 **Kentucky** ranks #39 of 51 with 1 of 7. State law gives homeowners a storm-repair cancel right. Missing: a competency license, a written contract, deposit protection, a recovery fund that pays homeowners, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
-**Louisiana** ranks #35 of 51 with 1.5 of 7. State law gives homeowners a written contract. Partial: a license only for jobs of $50,000 or more, with a registration for home improvement work from $7,500. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
+**Louisiana** ranks #35 of 51 with 1.5 of 7. State law gives homeowners a written contract. Partial: a license for jobs of $50,000 or more, for structural work and for roof work of $7,500 or more, and a registration for other home improvement work from $7,500. Missing: deposit protection, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
 **Maine** ranks #25 of 51 with 2 of 7. State law gives homeowners a written contract, deposit protection. Missing: a competency license, a recovery fund that pays homeowners, a storm-repair cancel right, a contractor bond, a door-to-door cancel period longer than the federal 3 days.
 
