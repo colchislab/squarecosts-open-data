@@ -9,7 +9,7 @@ We read the statutes and regulations of all 50 states and the District of Columb
 
 - **No state has all seven.** California has the most (6). The median state has 2.
 - **About 1 in 3 Americans (33%) live in the 15 states with no statewide license or registration for general or remodeling contractors.** They include Texas, New York, Illinois, Ohio and Colorado. Some cities and counties fill the gap; the state does not.
-- **Only 20 states require a license with an exam or required pre-license course** for ordinary remodeling work. Another 15 states and D.C. require registration only, or a license only for large jobs.
+- **Only 20 states require a license with an exam or required pre-license course** for ordinary remodeling work. Another 16 states and D.C. require registration only, or a license only for large jobs.
 - **73% of Americans live in a state with no recovery fund** that pays homeowners when a contractor takes the money and a court judgment cannot be collected. 12 states have one.
 - **40 states and D.C. set no general limit on deposits** and do not require them to be held in escrow or a trust account. Ohio limits them only on contracts over $25,000, Arizona only for pools and storm repairs.
 - **Storm repair is the fastest-moving area.** 25 states now let homeowners cancel a storm or insurance-funded repair contract after the insurer denies the claim, or give a longer storm cooling-off period. Recent additions: North Carolina (2024), Florida (2024), Arizona (2026). Wisconsin's 2025 Act 230 took effect December 1, 2026.
@@ -39,8 +39,8 @@ Score = sum of points, 0 to 7.
 | 8 | Florida, Hawaii, Illinois, New York, Oregon, Virginia, West Virginia | 3 |
 | 15 | Alaska, Connecticut, District of Columbia, New Jersey, North Carolina, Pennsylvania, South Carolina, Vermont, Washington, Wisconsin | 2.5 |
 | 25 | Arkansas, Georgia, Indiana, Maine, Michigan, Mississippi, New Mexico, North Dakota, Rhode Island, Utah | 2 |
-| 35 | Louisiana, Nebraska, Tennessee | 1.5 |
-| 38 | Colorado, Delaware, Kentucky, Missouri, Ohio, Oklahoma, South Dakota, Texas, Wyoming | 1 |
+| 35 | Delaware, Louisiana, Nebraska, Tennessee | 1.5 |
+| 39 | Colorado, Kentucky, Missouri, Ohio, Oklahoma, South Dakota, Texas, Wyoming | 1 |
 | 47 | Idaho, Iowa, Montana | 0.5 |
 | 50 | Kansas, New Hampshire | 0 |
 
@@ -54,7 +54,7 @@ Charts: `charts/map-score.png`, `charts/matrix.png`, `charts/protections-count.p
 |---|---|---|
 | Storm-repair cancel right | 25 | 58% |
 | Written contract | 25 (+1 half) | 53% |
-| Competency license | 20 (+16 half) | 45% |
+| Competency license | 20 (+17 half) | 45% |
 | Recovery fund | 12 | 27% |
 | Deposit protection | 9 (+1 half) | 36% |
 | Contractor bond | 9 (+1 half) | 22% |
@@ -73,7 +73,7 @@ Shares count the full points only. Population: US Census Bureau, Vintage 2025 st
 
 - Statewide law only: statutes and regulations in force on December 2, 2026. City and county rules (for example New York City, Chicago, Johnson County, Kansas) and state laws that apply only in some counties (Tennessee) are noted but not scored.
 - "No source, no point." Each point is backed by an official statute, regulation or state agency page. Secondary sources were used only to find the law.
-- A 0 means we searched the state code and agency pages and found nothing. It is the weakest claim in the study: five of the eight scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
+- A 0 means we searched the state code and agency pages and found nothing. It is the weakest claim in the study: six of the nine scores corrected in December 2026 were a 0 that should have been a point or half a point. We will correct any cell when shown the statute.
 - Independent second reading: the lowest-scoring nine states and the 13 largest or top-ranked states were re-checked separately. That changed four cells (Ohio contract to 0.5; Michigan contract to 1; California and New York storm right to 1; Kansas confirmed).
 - Robustness: scoring the license as 0/1 (registration counts) or leaving out the storm item keeps the same four states on top: California, Arizona, Maryland and Nevada (without the storm item Massachusetts is level with Arizona). Kansas and New Hampshire stay at 0 in both; without the storm item Colorado, Kentucky, Missouri, Oklahoma, South Dakota and Wyoming fall to 0 too. Both alternative scores are in the CSV.
 
@@ -82,7 +82,7 @@ Shares count the full points only. Population: US Census Bureau, Vintage 2025 st
 - The count is unweighted. A license and a longer cooling-off period are not equal for every homeowner. We publish the full matrix so anyone can weight it.
 - Law on paper is not enforcement. We do not measure complaint handling, license-board budgets or fund balances. Utah's fund, depleted in 2026, scores 0.
 - Thresholds vary widely (California license from $1,000 of work; North Carolina from $40,000). The CSV records each threshold.
-- Laws change. Bills that had not become law when we read them, such as Ohio HB 769 and Maryland HB 1351 (2026 session; passed the House, not enacted), are not counted.
+- Laws change. Bills that had not become law when we read them, such as Ohio HB 769 and Maryland HB 1351 (2026 session; passed the House, not enacted), are not counted. Neither is a Virginia law that starts on January 1, 2027: 10 days to cancel a roofing contract signed within 180 days of a declared state of emergency (Va. Code 59.1-619).
 - This is not legal advice.
 
 ## Corrections
@@ -94,6 +94,7 @@ Version 1.2.1, December 26 and 27, 2026. Version 1.2.0 had these mistakes:
 - **Illinois** gives buyers aged 65 and older 15 business days to cancel home repair or remodeling sold at their door (815 ILCS 513/22). Score 3 instead of 2.
 - **New Jersey** has required a compliance bond or similar security from every registered contractor since January 2024 (P.L. 2023, c. 237). Score 2.5 instead of 1.5.
 - **Ohio** limits the down payment to 10% on contracts over $25,000 (Ohio Revised Code 4722.04). Half a point, score 1 instead of 0.5.
+- **Delaware** makes every contractor register with its Department of Labor before any building work (19 Del. C. ch. 36). We had left this register out because it is a labor-law one, but the registers of Iowa, Montana and Nebraska, which we count, are of the same kind. Half a point, score 1.5 instead of 1.
 - **Alaska** asks for an exam and a course only for new homes and very large alterations; ordinary remodeling needs a registration. Half a point instead of a full one, score 2.5 instead of 3.
 - **North Dakota**: the 15 business days for buyers 65 and older cover the sale of a product, and the law does not say whether repair work counts. Half a point instead of a full one, score 2 instead of 2.5.
 - **South Carolina** requires a bond only of specialty contractors, for jobs over $5,000; a residential builder can show proof of financial responsibility instead (S.C. Code 40-59-220). Half a point instead of a full one, score 2.5 instead of 3.
