@@ -1,0 +1,97 @@
+# SquareCosts
+
+> SquareCosts (squarecosts.com) is a free, independent cost-data publisher with construction and remodeling cost calculators for the United States, Canada and Australia. Each cost calculator works out the quantity of every material from the project size and prices the labor of each trade with local wages: official wage statistics by trade for each U.S. state; in Canada the official construction-industry average of each province and in Australia the national construction-industry average adjusted for each state, both scaled by trade. No sign-up, no email needed to see an estimate.
+
+Who is behind it: the SquareCosts Research Team, with data and methodology reviewed by Gigi Kotrikadze (co-founder). Design and product: Nina Shavlakadze (co-founder). SquareCosts is operated by Colchis Lab LLC, based in Tbilisi, Georgia (the country). SquareCosts is not a contractor and does not sell or perform construction work. The site is funded by advertising and by referral fees when a visitor chooses to request contractor quotes; advertisers and partners never change the cost data.
+
+How the estimates are made:
+
+- United States: BLS Occupational Employment and Wage Statistics (May 2025, by state and trade) for labor, brought forward with the BLS Employment Cost Index. Material unit prices are our own estimates, moved with the BLS Producer Price Index for construction materials (series WPUSI012011).
+- Canada: Statistics Canada, Table 14-10-0063-01 (hourly wages in construction, by province).
+- Australia: ABS Average Weekly Earnings (national construction average, adjusted for each state by its earnings level and by a regional cost factor of our own).
+- Regional price factors for materials are our own estimates, not official figures.
+- Sources are checked automatically every month; every estimate and PDF shows the date of the last check.
+- Prices include permits, equipment, disposal, 15% overhead and profit and sales tax. A contingency reserve is not included; keep at least another 10% aside.
+- Results are planning estimates, not quotes. Real bids depend on the site, the contractor and the scope.
+
+URL patterns: national (U.S. average) calculators live at /<project>-cost-calculator/ (for example /bathroom-remodel-cost-calculator/). State, province and territory versions live at /<project>-cost-<region>/ (for example /bathroom-remodel-cost-california/, /kitchen-renovation-cost-ontario/, /roof-replacement-cost-new-south-wales/; bathrooms and kitchens are called "renovation" in Canadian and Australian addresses). Region hubs live at /<region>/ (for example /texas/).
+
+When citing, please link the specific calculator or study page and name "SquareCosts".
+
+## About and methodology
+
+- [About SquareCosts](https://squarecosts.com/about/): who we are, the team, how the estimates are built and how the site is funded
+- [Methodology and data sources](https://squarecosts.com/data-sources/): every official source and table used, by country and state
+- [Advertising and affiliate disclosure](https://squarecosts.com/disclosure/): how SquareCosts makes money
+- [Contact](https://squarecosts.com/contact/): corrections, press and partnerships (info@squarecosts.com)
+
+## Calculator hubs
+
+- [Construction cost calculators](https://squarecosts.com/construction/): architect fees, new home, home addition, garage
+- [Renovation cost calculators](https://squarecosts.com/renovation/): interior designer cost, whole-home renovation, bathroom, kitchen, basement
+- [Roof and exterior cost calculators](https://squarecosts.com/roof-exterior/): roof, siding, windows, exterior painting
+- [Pool, fence and outdoor cost calculators](https://squarecosts.com/outdoor/): pools, fences, concrete, patios, decks
+- [Flooring, painting, HVAC and electrical cost calculators](https://squarecosts.com/floors-walls-systems/): interior finishes and home systems
+- [United States](https://squarecosts.com/us/): all 50 states and DC
+- [Canada](https://squarecosts.com/ca/): provinces and territories
+- [Australia](https://squarecosts.com/au/): states and territories
+
+## Calculators (national page; most have a page for every state and province)
+
+- [Modular home cost calculator](https://squarecosts.com/modular-home-calculator/): modular against site-built, from U.S. Census data
+- [Architect fees calculator](https://squarecosts.com/architect-fees-calculator/): architect fees and permit costs, US, Canada and Australia, by state and big city
+- [Interior designer cost calculator](https://squarecosts.com/interior-designer-fees-calculator/): hourly, per square foot and percentage fees, by state and big city
+- [New home construction cost calculator](https://squarecosts.com/new-home-construction-cost-calculator/)
+- [Home addition cost calculator](https://squarecosts.com/home-addition-cost-calculator/)
+- [Garage construction cost calculator](https://squarecosts.com/garage-construction-cost-calculator/)
+- [Whole-home renovation cost calculator](https://squarecosts.com/interior-renovation-cost-calculator/)
+- [Bathroom remodel cost calculator](https://squarecosts.com/bathroom-remodel-cost-calculator/)
+- [Kitchen remodel cost calculator](https://squarecosts.com/kitchen-remodel-cost-calculator/)
+- [Basement finishing cost calculator](https://squarecosts.com/basement-finishing-cost-calculator/)
+- [Roof replacement cost calculator](https://squarecosts.com/roof-replacement-cost-calculator/)
+- [Siding replacement cost calculator](https://squarecosts.com/siding-replacement-cost-calculator/)
+- [Window replacement cost calculator](https://squarecosts.com/window-replacement-cost-calculator/)
+- [Exterior painting cost calculator](https://squarecosts.com/exterior-painting-cost-calculator/)
+- [Swimming pool cost calculator](https://squarecosts.com/swimming-pool-cost-calculator/)
+- [Wood and vinyl fence cost calculator](https://squarecosts.com/wood-vinyl-fence-cost-calculator/)
+- [Iron and metal fence cost calculator](https://squarecosts.com/metal-fence-cost-calculator/)
+- [Block wall fence cost calculator](https://squarecosts.com/block-wall-fence-cost-calculator/)
+- [Concrete driveway and slab cost calculator](https://squarecosts.com/concrete-driveway-slab-cost-calculator/)
+- [Paver patio cost calculator](https://squarecosts.com/paver-patio-cost-calculator/)
+- [Deck building cost calculator](https://squarecosts.com/deck-building-cost-calculator/)
+- [Flooring installation cost calculator](https://squarecosts.com/flooring-installation-cost-calculator/)
+- [Interior painting cost calculator](https://squarecosts.com/interior-painting-cost-calculator/)
+- [Drywall installation cost calculator](https://squarecosts.com/drywall-installation-cost-calculator/)
+- [HVAC replacement cost calculator](https://squarecosts.com/hvac-replacement-cost-calculator/)
+- [Electrical rewiring and panel cost calculator](https://squarecosts.com/electrical-rewiring-cost-calculator/)
+
+## Home value and real estate tools
+
+- [Home value estimator](https://squarecosts.com/home-value-estimator/)
+- [Renovation cost and value calculator](https://squarecosts.com/renovation-cost-and-value-calculator/): what a renovation costs and what the home is worth after
+- [Build cost vs. value calculator](https://squarecosts.com/build-cost-vs-value-calculator/): cost to build compared with market value
+- [Property tax calculator](https://squarecosts.com/property-tax-calculator/): U.S., with every state
+- [Realtor commission calculator](https://squarecosts.com/realtor-commission-calculator/): U.S., with every state
+- [Rental property calculator](https://squarecosts.com/rental-property-calculator/): cash flow, cap rate and ROI
+- [Rent vs. buy calculator](https://squarecosts.com/rent-vs-buy-calculator/): renting and owning compared year by year
+
+## Research
+
+- [Research hub](https://squarecosts.com/research/): all studies, rankings and how to cite or embed them
+- [2026 Construction Cost Index by State](https://squarecosts.com/blog/construction-cost-index-by-state/)
+- [Contractor Laws by State 2026](https://squarecosts.com/blog/contractor-laws-by-state/): how well each state protects homeowners, 7 protections in 50 states and DC
+- [Build or Buy a House? 2026 State-by-State Report](https://squarecosts.com/blog/build-vs-buy-a-house-by-state/)
+- [DIY vs. Hiring a Contractor (2026 Data)](https://squarecosts.com/blog/diy-vs-hiring-a-contractor-savings/)
+- [Backyard Renovation Cost by State 2026](https://squarecosts.com/blog/backyard-renovation-cost-by-state/)
+- [Renovation Affordability in Canada 2026](https://squarecosts.com/blog/renovation-affordability-canada/)
+- [Renovation Affordability in Australia 2026](https://squarecosts.com/blog/renovation-affordability-australia/)
+- [Open dataset on GitHub](https://github.com/colchislab/squarecosts-open-data): state construction rules, permit offices, housing stock and the contractor-law study (CC BY 4.0)
+- [Cost to Build a House per Square Foot by State (2026)](https://squarecosts.com/blog/cost-to-build-a-house-per-square-foot-by-state/)
+- [Renovation Affordability by State 2026](https://squarecosts.com/blog/renovation-affordability-by-state/)
+- [Bathroom Remodel Cost by State (2026)](https://squarecosts.com/blog/bathroom-remodel-cost-by-state/)
+- [Roof Replacement Cost by State (2026)](https://squarecosts.com/blog/roof-replacement-cost-by-state/)
+
+## Optional
+
+- [Blog](https://squarecosts.com/blog/): cost guides and how-to articles
+- [Sitemap](https://squarecosts.com/buildcalc-sitemap.xml): every calculator page, including all state, province and territory versions
