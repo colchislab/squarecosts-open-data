@@ -82,7 +82,7 @@ Shares count the full points only. Population: US Census Bureau, Vintage 2025 st
 - The count is unweighted. A license and a longer cooling-off period are not equal for every homeowner. We publish the full matrix so anyone can weight it.
 - Law on paper is not enforcement. We do not measure complaint handling, license-board budgets or fund balances. Utah's fund, depleted in 2026, scores 0.
 - Thresholds vary widely (California license from $1,000 of work; North Carolina from $40,000). The CSV records each threshold.
-- Laws change. Bills that had not become law when we read them, such as Ohio HB 769 and Maryland HB 1351 (2026 session; passed the House, not enacted), are not counted. Neither is a Virginia law that starts on January 1, 2027: 10 days, or until a permit is issued, a temporary repair is made or the work on the final roof begins, whichever comes first, to cancel a roofing contract signed within 180 days of a declared state of emergency (Va. Code 59.1-619).
+- Laws change. Bills that had not become law when we read them, such as Ohio HB 769 and Maryland HB 1351 (2026 session; passed the House, not enacted), are not counted. Neither is a Virginia law that starts on January 1, 2027: 10 days from signing, or until a permit is issued, a temporary repair is made or the work on the final roof begins, whichever comes first, to cancel a roofing contract signed within 180 days after the Governor declares a state of emergency for the area (Va. Code 59.1-619).
 - This is not legal advice.
 
 ## Corrections
